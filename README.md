@@ -2,7 +2,7 @@
 
 A multi-parameter power transformer protection and health-monitoring pipeline combining **87T percentage-biased differential protection** (20 MVA, 132/33 kV Dyn11), **IEC 60599 Duval Triangle 1 Dissolved Gas Analysis (DGA)**, and **Arduino (C/C++) temperature and vibration sensing** into a unified health-index and trip decision engine.
 
-## System Architecture
+## System Architecture 
 
 ```mermaid
 flowchart LR
